@@ -2,6 +2,10 @@
 
 A color for every process. A dark theme for [Omarchy](https://omarchy.org).
 
+![Moodring preview](preview.png)
+
+The preview is a drawing of the theme in use, not a screenshot.
+
 ## Install
 
 ```bash
@@ -9,6 +13,14 @@ omarchy theme install https://github.com/neshath/omarchy-moodring-theme
 ```
 
 You can also paste that address into the theme installer in the Omarchy menu. Omarchy switches to the theme as soon as it's installed. To come back to it later, press `Super + Ctrl + T` and pick Moodring.
+
+## Wallpapers
+
+Press `Super + Ctrl + W` to choose between them.
+
+![Moodring wallpaper 1](backgrounds/1-moodring.jpg)
+
+![Moodring wallpaper 2](backgrounds/2-moodring.jpg)
 
 ## Colors
 
